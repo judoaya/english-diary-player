@@ -8,7 +8,7 @@
 //
 // アスタナ用の文は sentences_astana.js に保管しています（読み込まれません）。
 
-const SENTENCES_WEEK = "グランドスラム東京2026 取材用（12月5日・6日）全98文";
+const SENTENCES_WEEK = "グランドスラム東京2026 取材用（12月5日・6日）全105文";
 
 const SENTENCES = [
 
@@ -16,6 +16,7 @@ const SENTENCES = [
   { en: "Sorry, could you say that again?", ja: "すみません、もう一度言ってもらえますか？", cat: "聞き返し", keep: true },
   { en: "Could you speak a little more slowly, please?", ja: "もう少しゆっくり話してもらえますか？", cat: "聞き返し", keep: true },
   { en: "Sorry, my English isn't perfect.", ja: "すみません、英語が完璧ではなくて。", cat: "聞き返し", keep: true },
+    { en: "Sorry, may I use a translation app?", ja: "すみません、翻訳アプリを使ってもいいですか？", cat: "聞き返し", isNew: true },
   { en: "Sorry, how do you pronounce your name?", ja: "すみません、お名前はどう発音しますか？", cat: "聞き返し", keep: true },
   { en: "Could you write your name here for me?", ja: "ここにお名前を書いてもらえますか？", cat: "聞き返し", keep: true },
   { en: "I'm not sure I understood. Could you write it down?", ja: "よく分からなかったので、書いてもらえますか？", cat: "聞き返し", keep: true },
@@ -45,6 +46,12 @@ const SENTENCES = [
   { en: "What's your favourite Japanese word?", ja: "好きな日本語は何ですか？", cat: "許可と共通の質問" },
   { en: "What did you have for breakfast today?", ja: "今朝は何を食べましたか？", cat: "許可と共通の質問", keep: true, isNew: true },
   { en: "Just one last question.", ja: "最後にひとつだけ質問させてください。", cat: "許可と共通の質問" },
+    { en: "What song did you listen to the most this year?", ja: "今年一番聴いた曲は何ですか？", cat: "許可と共通の質問", isNew: true },
+  { en: "I love music from other countries.", ja: "海外の音楽が大好きです。", cat: "許可と共通の質問", isNew: true },
+  { en: "I'm more interested in music from your country.", ja: "アメリカの曲より、あなたの国の音楽に興味があります。", cat: "許可と共通の質問", isNew: true },
+  { en: "Could you show me the title on your phone?", ja: "スマホで曲名を見せてもらえますか？", cat: "許可と共通の質問", isNew: true },
+  { en: "Could I take a photo of the screen?", ja: "画面の写真を撮ってもいいですか？", cat: "許可と共通の質問", isNew: true },
+  { en: "I'd like to share it on Instagram and tag you. Is that okay?", ja: "インスタで紹介してタグ付けしたいのですが、いいですか？", cat: "許可と共通の質問", isNew: true },
 
   // --- 選手ごとの話題 ---
   { en: "Did your family come to watch you today?", ja: "今日はご家族が応援に来ていますか？", cat: "選手ごとの話題" },

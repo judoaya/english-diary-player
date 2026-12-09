@@ -8,24 +8,25 @@
 //
 // アスタナ用の文は sentences_astana.js に保管しています（読み込まれません）。
 
-const SENTENCES_WEEK = "2027世界選手権用全58文";
+const SENTENCES_WEEK = "アスタナ世界選手権2027 取材用（2027年6月）全59文";
 
 const SENTENCES = [
 
   // --- 聞き返し・確認 ---
-  { en: "Sorry, could you say that again?", ja: "すみません、もう一度言ってもらえますか？", cat: "聞き返し", keep: true },
-  { en: "Could you speak a little more slowly, please?", ja: "もう少しゆっくり話してもらえますか？", cat: "聞き返し", keep: true },
+  { en: "Sorry, could you repeat that, please?", ja: "すみません、もう一度お願いできますか？", cat: "聞き返し", keep: true, isNew: true },
+  { en: "Could you slow down a little, please?", ja: "もう少しゆっくりお願いできますか？", cat: "聞き返し", keep: true, isNew: true },
   { en: "Sorry, my English isn't perfect.", ja: "すみません、英語が完璧ではなくて。", cat: "聞き返し", keep: true },
     { en: "Sorry, may I use a translation app?", ja: "すみません、翻訳アプリを使ってもいいですか？", cat: "聞き返し", isNew: true },
-  { en: "Sorry, how do you pronounce your name?", ja: "すみません、お名前はどう発音しますか？", cat: "聞き返し", keep: true },
+  { en: "Sorry, how do I say your name?", ja: "すみません、お名前はどう読みますか？", cat: "聞き返し", keep: true, isNew: true },
   { en: "Could you write your name here for me?", ja: "ここにお名前を書いてもらえますか？", cat: "聞き返し", keep: true },
   { en: "I'm not sure I understood. Could you write it down?", ja: "よく分からなかったので、書いてもらえますか？", cat: "聞き返し", keep: true },
 
   // --- 自己紹介・名刺 ---
   { en: "Здравствуйте", ja: "こんにちは", cat: "自己紹介", keep: true, lang: "ru-RU" },
+  { en: "Меня зовут Ая.", ja: "私の名前はアヤです。", cat: "自己紹介", keep: true, isNew: true, lang: "ru-RU" },
   { en: "Hi, I'm Aya from eJudo, a Japanese judo website.", ja: "こんにちは、日本の柔道サイトeJudoのアヤです。", cat: "自己紹介" },
-  { en: "I introduce overseas players to Japanese judo fans.", ja: "海外の選手を日本の柔道ファンに紹介しています。", cat: "自己紹介" },
-  { en: "I'm not a judo expert, I'm just a huge fan.", ja: "柔道の専門家ではなく、ただの大ファンです。", cat: "自己紹介", keep: true },
+  { en: "I introduce the memorable life stories of overseas players.", ja: "海外の選手の印象的な人生ストーリーを紹介しています。", cat: "自己紹介", isNew: true },
+  { en: "I'm not a judo expert, but I love watching judo.", ja: "私は柔道の専門家ではありませんが、柔道観戦が大好きです。", cat: "自己紹介", keep: true, isNew: true },
   { en: "I write a weekly column about overseas judo players.", ja: "海外の柔道選手について週一でコラムを書いています。", cat: "自己紹介", keep: true },
   { en: "Here's my card. You can scan the QR code.", ja: "名刺をどうぞ。QRコードを読み取れます。", cat: "自己紹介" },
   { en: "Do you have a minute for a quick question?", ja: "少しだけ質問してもいいですか？", cat: "自己紹介" },
@@ -38,34 +39,34 @@ const SENTENCES = [
   { en: "Can I quote you on that?", ja: "今のお話を記事で使ってもいいですか？", cat: "許可と共通の質問" },
   { en: "Is it okay if I take a photo of you?", ja: "写真を撮ってもいいですか？", cat: "許可と共通の質問" },
   { en: "How does it feel right now?", ja: "今の気持ちはどうですか？", cat: "許可と共通の質問" },
-  { en: "What do you like about Japan?", ja: "日本のどんなところが好きですか？", cat: "許可と共通の質問" },
+  { en: "What's your favourite thing about Japan?", ja: "日本で一番好きなことは何ですか？", cat: "許可と共通の質問", isNew: true },
   { en: "What's your impression of Japanese fans?", ja: "日本のファンの印象はどうですか？", cat: "許可と共通の質問" },
   { en: "How do you feel about today's result?", ja: "今日の結果をどう感じていますか？", cat: "許可と共通の質問" },
-  { en: "How do you like Tokyo so far?", ja: "東京はどうですか？", cat: "許可と共通の質問" },
+  { en: "Are you enjoying Tokyo so far?", ja: "ここまで東京は楽しめていますか？", cat: "許可と共通の質問", isNew: true },
   { en: "Could you say a few words to your fans in Japan?", ja: "日本のファンにひと言お願いできますか？", cat: "許可と共通の質問" },
-  { en: "What's your favourite Japanese word?", ja: "好きな日本語は何ですか？", cat: "許可と共通の質問" },
+  { en: "Do you know any Japanese words?", ja: "知っている日本語はありますか？", cat: "許可と共通の質問", isNew: true },
   { en: "What did you have for breakfast today?", ja: "今朝は何を食べましたか？", cat: "許可と共通の質問", keep: true, isNew: true },
   { en: "Just one last question.", ja: "最後にひとつだけ質問させてください。", cat: "許可と共通の質問" },
-    { en: "What song did you listen to the most this year?", ja: "今年一番聴いた曲は何ですか？", cat: "許可と共通の質問", isNew: true },
+  { en: "Could you tell me the song you listen to most these days?", ja: "あなたが今一番よく聴く曲を教えてください。", cat: "許可と共通の質問", isNew: true },
   { en: "I love music from other countries.", ja: "海外の音楽が大好きです。", cat: "許可と共通の質問", isNew: true },
-  { en: "I'm more interested in music from your country.", ja: "アメリカの曲より、あなたの国の音楽に興味があります。", cat: "許可と共通の質問", isNew: true },
+  { en: "I'd love to hear music from your country.", ja: "あなたの国の音楽をぜひ聴いてみたいです。", cat: "許可と共通の質問", isNew: true },
   { en: "Could you show me the title on your phone?", ja: "スマホで曲名を見せてもらえますか？", cat: "許可と共通の質問", isNew: true },
   { en: "Could I take a photo of the screen?", ja: "画面の写真を撮ってもいいですか？", cat: "許可と共通の質問", isNew: true },
   { en: "I'd like to share it on Instagram and tag you. Is that okay?", ja: "インスタで紹介してタグ付けしたいのですが、いいですか？", cat: "許可と共通の質問", isNew: true },
 
   // --- 選手ごとの話題 ---
   { en: "Did your family come to watch you today?", ja: "今日はご家族が応援に来ていますか？", cat: "選手ごとの話題" },
-  { en: "Your family must be so proud of you.", ja: "ご家族もきっと誇りに思っていますね。", cat: "選手ごとの話題" },
-  { en: "What's your favourite Japanese food?", ja: "好きな日本の食べ物は何ですか？", cat: "選手ごとの話題" },
-  { en: "How many times have you been to Japan?", ja: "日本に来るのは何度目ですか？", cat: "選手ごとの話題", isNew: true },
-  { en: "Is there anything you want to do in Tokyo?", ja: "東京でやってみたいことはありますか？", cat: "選手ごとの話題" },
+  { en: "I'm sure your family is very proud of you.", ja: "ご家族もきっと、とても誇りに思っていますよ。", cat: "選手ごとの話題", isNew: true },
+  { en: "What do you always eat after the weigh-in?", ja: "減量明けに必ず食べるものは何ですか？", cat: "選手ごとの話題", isNew: true },
+  { en: "Is this your first time in Japan?", ja: "日本は初めてですか？", cat: "選手ごとの話題", isNew: true },
+  { en: "Do you try the local food when you compete abroad?", ja: "海外で大会がある時は現地の料理を食べますか？", cat: "選手ごとの話題", isNew: true },
 
   // --- 負けた直後の選手へ ---
   { en: "Sorry, I know this is a hard moment.", ja: "つらいときにすみません。", cat: "負けた選手へ" },
   { en: "You fought really well today.", ja: "今日は本当にいい試合でした。", cat: "負けた選手へ" },
   { en: "I'm a big fan, and I'll keep supporting you.", ja: "大ファンです。これからも応援しています。", cat: "負けた選手へ" },
   { en: "Please get some rest.", ja: "ゆっくり休んでくださいね。", cat: "負けた選手へ" },
-  { en: "No questions today. I just wanted to say thank you.", ja: "質問はありません。お礼を言いたかっただけです。", cat: "負けた選手へ" },
+  { en: "Thank you for agreeing to this interview.", ja: "インタビューを受けてくれてありがとう。", cat: "負けた選手へ", isNew: true },
   { en: "Thank you for the great match.", ja: "素晴らしい試合をありがとうございました。", cat: "負けた選手へ" },
   { en: "Good luck at your next tournament.", ja: "次の大会も頑張ってください。", cat: "負けた選手へ" },
 

@@ -15,10 +15,10 @@ const SENTENCES = [
   // --- 聞き返し・確認 ---
   { en: "Sorry, could you repeat that, please?", ja: "すみません、もう一度お願いできますか？", cat: "聞き返し", keep: true, isNew: true },
   { en: "Could you slow down a little, please?", ja: "もう少しゆっくりお願いできますか？", cat: "聞き返し", keep: true, isNew: true },
-  { en: "Sorry, my English isn't perfect.", ja: "すみません、英語が完璧ではなくて。", cat: "聞き返し", keep: true },
-    { en: "Sorry, may I use a translation app?", ja: "すみません、翻訳アプリを使ってもいいですか？", cat: "聞き返し", isNew: true },
+  { en: "I'm still learning English, so sorry if I'm hard to understand.", ja: "すみません、英語勉強中です。聞き取りにくかったらごめんなさい。", cat: "聞き返し", keep: true, isNew: true },
+  { en: "Can I use a translation app, please?", ja: "翻訳アプリを使ってもいいですか？", cat: "聞き返し", isNew: true },
   { en: "Sorry, how do I say your name?", ja: "すみません、お名前はどう読みますか？", cat: "聞き返し", keep: true, isNew: true },
-  { en: "Could you write your name here for me?", ja: "ここにお名前を書いてもらえますか？", cat: "聞き返し", keep: true },
+  { en: "Could you write your name here, please?", ja: "ここにお名前を書いてもらえますか？", cat: "聞き返し", keep: true, isNew: true },
   { en: "I'm not sure I understood. Could you write it down?", ja: "よく分からなかったので、書いてもらえますか？", cat: "聞き返し", keep: true },
 
   // --- 自己紹介・名刺 ---
@@ -28,7 +28,7 @@ const SENTENCES = [
   { en: "I introduce the memorable life stories of overseas players.", ja: "海外の選手の印象的な人生ストーリーを紹介しています。", cat: "自己紹介", isNew: true },
   { en: "I'm not a judo expert, but I love watching judo.", ja: "私は柔道の専門家ではありませんが、柔道観戦が大好きです。", cat: "自己紹介", keep: true, isNew: true },
   { en: "I write a weekly column about overseas judo players.", ja: "海外の柔道選手について週一でコラムを書いています。", cat: "自己紹介", keep: true },
-  { en: "Here's my card. You can scan the QR code.", ja: "名刺をどうぞ。QRコードを読み取れます。", cat: "自己紹介" },
+  { en: "Here's my card. Please scan the QR code.", ja: "名刺をどうぞ。QRコードを読み取ってください。", cat: "自己紹介", isNew: true },
   { en: "Do you have a minute for a quick question?", ja: "少しだけ質問してもいいですか？", cat: "自己紹介" },
   { en: "Can I walk with you and ask one quick question?", ja: "歩きながら、ひとつだけ質問してもいいですか？", cat: "自己紹介" },
   { en: "Thank you so much for your time.", ja: "お時間をいただき、ありがとうございました。", cat: "自己紹介" },
@@ -36,15 +36,15 @@ const SENTENCES = [
   // --- 許可・共通の質問 ---
   { en: "Do you mind if I record this?", ja: "録音してもいいですか？", cat: "許可と共通の質問" },
   { en: "Would it be okay if I quote you in my article?", ja: "お話を記事で使ってもいいですか？", cat: "許可と共通の質問" },
-  { en: "Can I quote you on that?", ja: "今のお話を記事で使ってもいいですか？", cat: "許可と共通の質問" },
+  { en: "Can I use what you just said?", ja: "今のお話を使ってもいいですか？", cat: "許可と共通の質問", isNew: true },
   { en: "Is it okay if I take a photo of you?", ja: "写真を撮ってもいいですか？", cat: "許可と共通の質問" },
-  { en: "How does it feel right now?", ja: "今の気持ちはどうですか？", cat: "許可と共通の質問" },
-  { en: "What's your favourite thing about Japan?", ja: "日本で一番好きなことは何ですか？", cat: "許可と共通の質問", isNew: true },
+  { en: "Looking back on your matches today, what do you think?", ja: "今日の試合を振り返っていかがですか？", cat: "許可と共通の質問", isNew: true },
+  { en: "What do you enjoy most outside judo?", ja: "柔道以外で一番好きなことは何ですか？", cat: "許可と共通の質問", isNew: true },
   { en: "What's your impression of Japanese fans?", ja: "日本のファンの印象はどうですか？", cat: "許可と共通の質問" },
   { en: "How do you feel about today's result?", ja: "今日の結果をどう感じていますか？", cat: "許可と共通の質問" },
-  { en: "Are you enjoying Tokyo so far?", ja: "ここまで東京は楽しめていますか？", cat: "許可と共通の質問", isNew: true },
+  { en: "Are you enjoying Astana so far?", ja: "ここまでアスタナは楽しめていますか？", cat: "許可と共通の質問", isNew: true },
   { en: "Could you say a few words to your fans in Japan?", ja: "日本のファンにひと言お願いできますか？", cat: "許可と共通の質問" },
-  { en: "Do you know any Japanese words?", ja: "知っている日本語はありますか？", cat: "許可と共通の質問", isNew: true },
+  { en: "Do you have a favourite Japanese judoka?", ja: "好きな日本の柔道選手はいますか？", cat: "許可と共通の質問", isNew: true },
   { en: "What did you have for breakfast today?", ja: "今朝は何を食べましたか？", cat: "許可と共通の質問", keep: true, isNew: true },
   { en: "Just one last question.", ja: "最後にひとつだけ質問させてください。", cat: "許可と共通の質問" },
   { en: "Could you tell me the song you listen to most these days?", ja: "あなたが今一番よく聴く曲を教えてください。", cat: "許可と共通の質問", isNew: true },
@@ -58,7 +58,7 @@ const SENTENCES = [
   { en: "Did your family come to watch you today?", ja: "今日はご家族が応援に来ていますか？", cat: "選手ごとの話題" },
   { en: "I'm sure your family is very proud of you.", ja: "ご家族もきっと、とても誇りに思っていますよ。", cat: "選手ごとの話題", isNew: true },
   { en: "What do you always eat after the weigh-in?", ja: "減量明けに必ず食べるものは何ですか？", cat: "選手ごとの話題", isNew: true },
-  { en: "Is this your first time in Japan?", ja: "日本は初めてですか？", cat: "選手ごとの話題", isNew: true },
+  { en: "Have you ever been to Japan?", ja: "日本に来たことはありますか？", cat: "選手ごとの話題", isNew: true },
   { en: "Do you try the local food when you compete abroad?", ja: "海外で大会がある時は現地の料理を食べますか？", cat: "選手ごとの話題", isNew: true },
 
   // --- 負けた直後の選手へ ---

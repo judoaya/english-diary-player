@@ -8,9 +8,14 @@
 //
 // アスタナ用の文は sentences_astana.js に保管しています（読み込まれません）。
 
-const SENTENCES_WEEK = "アスタナ世界選手権2027 取材用（2027年6月）全59文";
+const SENTENCES_WEEK = "アスタナ世界選手権2027 取材用（2027年6月）全62文";
 
 const SENTENCES = [
+
+  // --- 覚える文 ---
+  { en: "I'm trying to enjoy every moment.", ja: "一瞬一瞬を楽しもうとしています。", cat: "覚える文", isNew: true },
+  { en: "It's a hard choice, not a sacrifice.", ja: "難しい選択であって、犠牲ではありません。", cat: "覚える文", isNew: true },
+  { en: "I want to fight my way to LA.", ja: "戦ってLAへの道を進みたい。", cat: "覚える文", isNew: true },
 
   // --- 聞き返し・確認 ---
   { en: "Sorry, could you repeat that, please?", ja: "すみません、もう一度お願いできますか？", cat: "聞き返し", keep: true, isNew: true },
